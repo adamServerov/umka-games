@@ -16,6 +16,8 @@ wait:1
 shot:5-gate
 key:4
 key:4
+restart
+shot:6-restarted
 sideways
 Letters|Буквы
 wait:1
@@ -25,5 +27,3 @@ wait:1
 Counting|Считаем
 Back|Назад
 upright
-restart
-shot:6-restarted
