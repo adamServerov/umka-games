@@ -1,0 +1,9 @@
+{
+  "appId": "app.polyanka.kids",
+  "appName": "Полянка",
+  "webDir": "www",
+  "backgroundColor": "#83C55Bff",
+  "loggingBehavior": "debug",
+  "zoomEnabled": false,
+  "android": { "webContentsDebuggingEnabled": false }
+}

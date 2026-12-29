@@ -1,0 +1,18 @@
+{
+  "appId": "app.polyanka.kids",
+  "appName": "Полянка",
+  "version": "1.0.0",
+  "versionCode": 1,
+  "keyPrefix": "PL",
+  "priceMonth": 149,
+  "priceYear": 890,
+  "developer": "",
+  "supportEmail": "",
+  "privacyUrl": "",
+  "buyMonthUrl": "",
+  "buyYearUrl": "",
+  "keyPublic": {
+    "x": "705lHzueGLT-9noto4edpQ4y6fGSLY-0Htuk5Ja8st4",
+    "y": "dUkfEDZClwe-t4POyWrxlM8j7uIF7OL9l9h6Mr_Uzsw"
+  }
+}

@@ -1,0 +1,20 @@
+Counting|Считаем
+wait:2
+shot:2-count
+key:4
+Letters|Буквы
+wait:2
+shot:3-letters
+key:4
+Find the pair|Найди пару
+wait:2
+Card 1|Карточка 1
+shot:4-memory
+key:4
+Build a word|Собери слово
+wait:1
+shot:5-gate
+key:4
+key:4
+restart
+shot:6-restarted
