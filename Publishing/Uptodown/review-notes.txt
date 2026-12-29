@@ -1,0 +1,11 @@
+Регистрация не нужна. Игра работает без интернета, все экраны находятся внутри неё: это не сайт. Рекламы нет, данные не собираются.
+Как проверить: на главном экране нажмите «Считаем» и выберите ответ. Закрытые игры, настройки и покупка открываются только после примера на умножение (вопрос для взрослых).
+Задания читает системный синтез речи Android.
+Premium открывается ключом: кнопка с человечком → пример → «Полянка Premium» → «У меня есть ключ» / person button → sum → Polyanka Premium → I have a key. Тестовый ключ: [TEST_KEY]
+Оплата проходит на внешней странице ЮKassa: 149 ₽ за месяц или 890 ₽ за год, разовый платёж без автопродления.
+
+No account is needed. The game works without internet and all screens are inside it: it is not a website. No ads, no data collection.
+To check: tap Counting on the first screen and pick an answer. Locked games, settings and purchase open only after a multiplication question (parental gate).
+Tasks are read by Android's own text-to-speech.
+Premium is unlocked with a key (see the path above). Test key: [TEST_KEY]
+It is paid on an external YooKassa page: 149 RUB a month or 890 RUB a year, one-time, no renewal.
