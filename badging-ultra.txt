@@ -1,0 +1,2 @@
+package: name='app.polyanka.kids.ultra' versionCode='2' versionName='1.1.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+application: label='Полянка Ultra' icon='res/BW.xml'
