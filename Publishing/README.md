@@ -2,7 +2,7 @@
 
 One folder per platform. Each has the app file, icon, pictures, texts and a step-by-step guide.
 
-**The app files here are version 1.0.0, signed and accepted by an Android 15 emulator test.** The Buy buttons in them do not work yet, because there are no payment links. Finish steps 1–4 below before you publish anywhere that sells Premium.
+**The app files here are version 1.1.0, signed and accepted by an Android 15 emulator test.** The Buy buttons in them do not work yet, because there are no payment links. Finish steps 1–4 below before you publish anywhere that sells Premium.
 
 | Order | Platform | Can you do it now? |
 |---|---|---|
@@ -17,6 +17,8 @@ One folder per platform. Each has the app file, icon, pictures, texts and a step
 | 9 | [Samsung Galaxy Store](Samsung-Galaxy-Store/) | Only with a registered company |
 
 Posts, banners and videos are in [Promotion](Promotion/).
+
+Your own test version with everything open is in [download](../download/). Do not upload it to stores.
 
 Rules were checked on 29–30 December 2026. If a store shows something different, trust the store.
 
@@ -36,9 +38,9 @@ GitHub → **Settings → Secrets and variables → Actions → New repository s
 
 | File | For |
 |---|---|
-| `polyanka-store-1.0.0.apk` | RuStore, NashStore, Uptodown, APKPure |
-| `polyanka-play-1.0.0.aab` | Google Play, Samsung |
-| `polyanka-play-1.0.0.apk` | Huawei |
+| `polyanka-store-1.1.0.apk` | RuStore, NashStore, Uptodown, APKPure |
+| `polyanka-play-1.1.0.aab` | Google Play, Samsung |
+| `polyanka-play-1.1.0.apk` | Huawei |
 
 Stores reject files with `UNSIGNED` in the name: step 3 is missing.
 

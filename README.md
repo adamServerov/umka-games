@@ -6,6 +6,7 @@ Fourteen learning games for children aged 3–7, with Ulya the snail. Russian an
 
 | Folder | What is inside |
 |---|---|
+| `download` | Your own Ultra version for testing: everything open |
 | `src` | The app itself |
 | `static` | Page, icons, pictures |
 | `android` | Android project (Capacitor) |
@@ -21,4 +22,4 @@ npm test          # check the rules
 npm run build     # make the web version in www
 ```
 
-Two editions come from one code: `store` (free part + Premium by key) and `play` (free part only, for Google Play, Huawei and Samsung).
+Three editions come from one code: `store` (free part + Premium by key), `play` (free part only, for Google Play, Huawei and Samsung) and `ultra` (your own test version).

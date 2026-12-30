@@ -1,6 +1,6 @@
 # RuStore
 
-File: **`polyanka-store-1.0.0.apk`**. The best first store for you: it is Russian, and it allows payment on your own page.
+File: **`polyanka-store-1.1.0.apk`**. The best first store for you: it is Russian, and it allows payment on your own page.
 
 ## Before you start
 - **Verify through Gosuslugi.** Since 23 December 2026 private developers without it cannot upload apps or updates. Console → «Разработчик» → VK Business ID → «Подтвердить профиль» → Госуслуги.
@@ -9,7 +9,7 @@ File: **`polyanka-store-1.0.0.apk`**. The best first store for you: it is Russia
 ## Steps
 1. Open https://console.rustore.ru and sign in with VK ID.
 2. «Приложения» → «Добавить приложение» → name from `listing-ru.txt`.
-3. «Загрузить версию» → upload `polyanka-store-1.0.0.apk`.
+3. «Загрузить версию» → upload `polyanka-store-1.1.0.apk`.
 4. Copy the short description, full description and «Что нового» from `listing-ru.txt`.
 5. Icon: `icon-512.png`. Screenshots: the five files in `screenshots/ru`, in order, 9:16.
 6. Category: Education (Образование) or Kids. Age: 0+.
