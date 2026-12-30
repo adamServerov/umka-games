@@ -2,8 +2,10 @@
 PKG=$1; OUT=$2; W=$(adb shell wm size | grep -oE '[0-9]+x[0-9]+' | tail -1); echo "screen $W"
 adb shell uiautomator dump /sdcard/u.xml >/dev/null 2>&1; adb exec-out cat /sdcard/u.xml > $OUT/ui.xml
 tap() {
-  for try in 1 2 3; do
+  for try in 1 2 3 4; do
     adb shell uiautomator dump /sdcard/u.xml >/dev/null 2>&1
+    # the emulator's own home screen sometimes freezes and covers the app with its message
+    if adb exec-out cat /sdcard/u.xml | grep -q "Launcher isn"; then adb shell input tap $(adb exec-out cat /sdcard/u.xml | python3 tools/android/find.py "Close app"); sleep 3; adb shell uiautomator dump /sdcard/u.xml >/dev/null 2>&1; fi
     if P=$(adb exec-out cat /sdcard/u.xml | python3 tools/android/find.py "$1"); then adb shell input tap $P; sleep 2; return; fi
     sleep 2
   done
