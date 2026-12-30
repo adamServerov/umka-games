@@ -1,3 +1,12 @@
+Русский
+wait:1
+shot:1-home-ru
+Считаем
+wait:1
+key:4
+English
+wait:1
+shot:1-home-en
 Counting|Считаем
 wait:2
 shot:2-count

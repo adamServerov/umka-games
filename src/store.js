@@ -22,6 +22,7 @@ export async function say(text) {
 }
 export function hush() { said++; try { if (native) TextToSpeech.stop().catch(() => {}); else window.speechSynthesis?.cancel(); } catch {} }
 export async function hasVoice() { if (!native) return true; try { return (await TextToSpeech.isLanguageSupported({ lang: lang() === 'ru' ? 'ru-RU' : 'en-US' })).supported; } catch { return false; } }
+export const addVoice = () => TextToSpeech.openInstall().catch(() => {});
 let ctx; const note = (f, at, len, type = 'sine', vol = .22) => { const o = ctx.createOscillator(), g = ctx.createGain(), t = ctx.currentTime + at; o.type = type; o.frequency.value = f; g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vol, t + .015); g.gain.exponentialRampToValueAtTime(.001, t + len); o.connect(g).connect(ctx.destination); o.start(t); o.stop(t + len + .05); };
 export const TONES = [523.25, 659.25, 783.99, 1046.5];
 export function sound(kind, n = 0) { if (!S.sound) return; try { ctx ||= new (window.AudioContext || window.webkitAudioContext)(); if (ctx.state === 'suspended') ctx.resume(); if (kind === 'yes') { note(659, 0, .18); note(988, .09, .3); } else if (kind === 'no') { note(247, 0, .22, 'triangle', .16); note(208, .12, .26, 'triangle', .14); } else if (kind === 'win') [523, 659, 784, 1047, 1319].forEach((f, i) => note(f, i * .1, .4)); else if (kind === 'tap') note(880, 0, .06, 'sine', .08); else if (kind === 'tone') { note(TONES[n], 0, .5, 'triangle', .3); note(TONES[n] * 2, 0, .3, 'sine', .07); } } catch {} }

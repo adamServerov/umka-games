@@ -2,11 +2,14 @@ apply plugin: 'com.android.application'
 import groovy.json.JsonSlurper
 def appConf = new JsonSlurper().parse(rootProject.file('../app.config.json'), 'UTF-8')
 
+// EDITION=ultra makes the personal test version: its own name and icon, installed next to the store version.
+def ultra = System.getenv('EDITION') == 'ultra'
+
 android {
     namespace = "app.polyanka.kids"
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "app.polyanka.kids"
+        applicationId appConf.appId + (ultra ? ".ultra" : "")
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode appConf.versionCode
@@ -18,6 +21,7 @@ android {
             ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
         }
     }
+    if (ultra) sourceSets { release { res.srcDirs = ['src/ultra/res'] } }
     signingConfigs {
         release {
             // Set these on the build machine. Without them the files come out unsigned.

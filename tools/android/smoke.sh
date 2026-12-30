@@ -14,3 +14,11 @@ adb shell dumpsys package $PKG | grep -E "permission\.|versionName|targetSdk" | 
 grep -E "Capacitor|chromium|$PKG" $OUT/log.txt | tail -200 > $OUT/log-short.txt; rm $OUT/log.txt
 
 [ -z "${FAIL:-}" ] || { echo "Some taps did not find their button:"; cat $OUT/not-found.txt; exit 1; }
+
+# The personal Ultra version: installs beside the store one, starts, opens a game that is locked in the store version.
+adb logcat -c; adb install -r ultra.apk || exit 1
+CLS=$PKG.MainActivity; PKG=$PKG.ultra; adb shell am start -W -n $PKG/$CLS; sleep 12; cp tools/android/taps.txt /tmp/taps.txt; cp tools/android/taps-ultra.txt tools/android/taps.txt
+bash tools/android/steps.sh $PKG $OUT; cp /tmp/taps.txt tools/android/taps.txt
+adb shell pidof $PKG > /dev/null || { echo "Ultra is not running"; exit 1; }
+adb logcat -d | grep -E "FATAL EXCEPTION|Capacitor/Console.*(Uncaught|SyntaxError)" && exit 1
+[ ! -s $OUT/not-found.txt ] || { cat $OUT/not-found.txt; exit 1; }
