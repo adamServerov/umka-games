@@ -1,0 +1,7 @@
+Регистрация не нужна. Игра работает без интернета, все экраны находятся внутри неё: это не сайт. Рекламы нет, данные не собираются.
+Как проверить: на главном экране нажмите «Считаем» и выберите ответ. Настройки открываются только после примера на умножение (вопрос для взрослых).
+Задания читает системный синтез речи Android.
+
+No account is needed. The game works without internet and all screens are inside it: it is not a website. No ads, no data collection.
+To check: tap Counting on the first screen and pick an answer. Settings open only after a multiplication question (parental gate).
+Tasks are read by Android's own text-to-speech.
