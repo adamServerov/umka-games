@@ -21,7 +21,7 @@ Repository **Settings → Pages → Deploy from a branch → main → / (root) �
 3. «Загрузить версию» → `polyanka-free-1.1.0.apk`.
 4. Copy the short text, full text and «Что нового» from `listing-ru.txt`.
 5. `icon-512.png` and the five pictures from `screenshots/ru`, 9:16.
-6. Category: Education (Образование) or Kids. Age 0+. Free. Payments: **none**.
+6. Type and category: game, «Детские». Age 0+. Free. Payments: **none**.
 7. E-mail adamsinov85@gmail.com, and the privacy link. Data: nothing is collected.
 8. Paste `review-notes.txt` → «Отправить на модерацию». Usually up to 7 days, sometimes 2 weeks.
 
@@ -29,7 +29,7 @@ Repository **Settings → Pages → Deploy from a branch → main → / (root) �
 https://en.uptodown.com/developers-console → **Add new app → Android** → the APK. Category Education. Texts and pictures from here (short text up to 70 characters). Licence: free, no purchases, no ads.
 
 ## 4. APKPure
-https://developer.apkpure.com → register with the start page above as your website → **Add application** (package `app.polyanka`) → **Manage versions** → the APK → submit. Usually 24–48 hours.
+https://developer.apkpure.com → register with the start page above as your website → **Add application** (package `app.polyanka.kids`) → **Manage versions** → the APK → submit. Usually 24–48 hours.
 
 ## 5. Google Play
 Follow [Google-Play](../Google-Play/). It needs $25 from a non-Russian card and 12 testers for 14 days. **Choose your own signing key before the first upload.**
